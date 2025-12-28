@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Socore_System/Socore_System.vcxproj" Id="e98defdd-083d-42e7-8015-2801619d4aaf" />
+</Solution>
